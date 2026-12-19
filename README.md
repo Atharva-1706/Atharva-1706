@@ -110,7 +110,7 @@ A retrieval-augmented generation system for querying and analysing large financi
 
 ## ✍️ Articles & Portfolio
 
-* 🌐 **Portfolio:** [Click Me 😋](https://singhhatharva.netlify.app)
+* 🌐 **Portfolio:** [Click Me 😋](https://singhatharvaa.netlify.app/)
 * 📄 **Resume:** [View my experience](https://docs.google.com/document/d/1uJyDihbeWklA8WKTGZ8HLJZ38wqN5BNb-MFvtl3TXWk/edit?usp=sharing)
 
 ---

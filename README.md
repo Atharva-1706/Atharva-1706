@@ -1,8 +1,8 @@
 # Hi 👋, I'm Atharva
 
-### Instrumentation Engineer who does coding too ⚡
+### Electronics & Communication Engineer who does coding too ⚡
 
-I'm an **Instrumentation Engineering student** interested in **Embedded Systems, RF & Antenna Design, Machine Learning and Software Development**.
+I'm an **Engineering student** interested in **Embedded Systems, RF & Antenna Design, Machine Learning and Software Development**.
 
 I like building things that sit somewhere between **hardware and software** — from embedded systems and sensors to ML-powered applications and RF simulations.
 
@@ -110,8 +110,8 @@ A retrieval-augmented generation system for querying and analysing large financi
 
 ## ✍️ Articles & Portfolio
 
-* 🌐 **Portfolio:** [Click Me 😋](https://singhatharva.netlify.app/)
-* 📄 **Resume:** [View my experience](https://drive.google.com/file/d/14mSvuusDuXFlQNWLUsHBO-B8-bC2Tl9l)
+* 🌐 **Portfolio:** [Click Me 😋](https://singhhatharva.netlify.app)
+* 📄 **Resume:** [View my experience](https://docs.google.com/document/d/1uJyDihbeWklA8WKTGZ8HLJZ38wqN5BNb-MFvtl3TXWk/edit?usp=sharing)
 
 ---
 
